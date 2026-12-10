@@ -23,7 +23,7 @@ Explore the paintings, observe the differences between them, and interview the m
 
 Check out the game on itch.io:
 
-**[▶ Play Impressionist Mystery on itch.io](https://igormiigamedev.itch.io/thecolorofguilt)**
+**[▶ Play The Color Of Guilt on itch.io](https://igormiigamedev.itch.io/thecolorofguilt)**
 
 <img width="1785" height="988" alt="Screenshot 2026-12-10 203219" src="https://github.com/user-attachments/assets/3e826669-2af9-422c-81e2-d5a352abac8a" />
 
